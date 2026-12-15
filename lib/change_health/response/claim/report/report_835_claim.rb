@@ -8,6 +8,7 @@ module ChangeHealth
         property :claim_payment_amount, required: false
         property :claim_payment_remark_codes, required: false
         property :claim_status_code, required: false
+        property :crossover_carrier, required: false
         property :patient_control_number, required: false
         property :payer_claim_control_number, required: false
         property :service_lines, required: false
