@@ -161,6 +161,7 @@ module ChangeHealth
                   claim_payment_amount: claim_payment_amount,
                   claim_payment_remark_codes: claim_payment_remark_codes,
                   claim_status_code: claim_status_code,
+                  crossover_carrier: payment_info['crossoverCarrier'],
                   id: claim_id,
                   patient_control_number: patient_control_number,
                   patient_first_name: patient_first_name,

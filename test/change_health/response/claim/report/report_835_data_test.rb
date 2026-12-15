@@ -227,6 +227,23 @@ class Report835DataTest < Minitest::Test
           end
         end
       end
+
+      describe 'crossover carrier' do
+        it 'is nil when the claim has no crossoverCarrier' do
+          assert_nil report_data.payments[0].claims[0].crossover_carrier
+        end
+
+        describe 'when the claim has a crossoverCarrier' do
+          let(:report_name) { 'R5000000.XY' }
+
+          it 'passes the carrier through as-is' do
+            assert_equal(
+              { 'organizationName' => 'HUMANA, INC.', 'payorId' => '00268' },
+              report_data.payments[0].claims[0].crossover_carrier
+            )
+          end
+        end
+      end
     end
   end
 end
